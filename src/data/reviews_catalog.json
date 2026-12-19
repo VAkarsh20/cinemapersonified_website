@@ -1,5 +1,18 @@
 [
   {
+    "id": 742,
+    "title": "The Further Mis-Adventures of Cliff Booth",
+    "release_year": 2026,
+    "rating": 8.5,
+    "review_date": "11/25/2026",
+    "imdb_id": "tt36408401",
+    "redux": false,
+    "filename": "The Further Mis-Adventures of Cliff Booth (2026)",
+    "director": "David Fincher",
+    "letterboxd_slug": "the-further-mis-adventures-of-cliff-booth",
+    "poster_path": "/5jO6rhfethzH7xdWl6KCOxCNCzQ.jpg"
+  },
+  {
     "id": 738,
     "title": "Godzilla Minus Zero",
     "release_year": 2026,
