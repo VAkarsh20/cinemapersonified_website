@@ -1,5 +1,18 @@
 [
   {
+    "id": 744,
+    "title": "Dune: Part Three",
+    "release_year": 2026,
+    "rating": 5.7,
+    "review_date": "12/15/2026",
+    "imdb_id": "tt31378509",
+    "redux": false,
+    "filename": "Dune Part Three (2026)",
+    "director": "Denis Villeneuve",
+    "letterboxd_slug": "dune-part-three",
+    "poster_path": "/glt0v4I89rMWstDNCaFXc5SNyO1.jpg"
+  },
+  {
     "id": 742,
     "title": "The Further Mis-Adventures of Cliff Booth",
     "release_year": 2026,
